@@ -1,0 +1,101 @@
+{
+  "repository": "RP2040-SPI-NAND-PNDR",
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 83,
+      "sha256": "9d1093462395bcefb9d0a3d822e5b1fcd24d111d6eda89f973ad81b0d5b388f4"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "bytes": 117,
+      "sha256": "8ee1a5d126f59ea6d4ba2a76e88815935d1a88345b1edc52d02e57b34491d638"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "bytes": 228,
+      "sha256": "0a94d4c941d25f5adf20fcbd8db363a1f645372593d1e2f7da442b4cf4f66e03"
+    },
+    {
+      "path": "docs/en/BUILD_AND_TEST.md",
+      "bytes": 244,
+      "sha256": "89b8f77f47d11534126586bca316069939e4ab9af6d83962ea577a46a386cb04"
+    },
+    {
+      "path": "docs/en/PNDR.md",
+      "bytes": 173,
+      "sha256": "aad8f4489737b1729cdd2375aac03cf29727eff9d0894626be6eba814df0c2f1"
+    },
+    {
+      "path": "docs/es/COMPILACION_Y_PRUEBAS.md",
+      "bytes": 254,
+      "sha256": "d8d4922b01218e2f8ac305839deac80755d424343006c471f877f2fcd274e308"
+    },
+    {
+      "path": "docs/es/PNDR.md",
+      "bytes": 200,
+      "sha256": "55ef05f3bb34e4a4362c54dd5dc0386c4e077a0c0fce62667357d45529ac233e"
+    },
+    {
+      "path": "firmware/CMakeLists.txt",
+      "bytes": 645,
+      "sha256": "224e0c828e3fbaa987d89e0073009877af4226982f1ffa4a9a9700e9f617ca45"
+    },
+    {
+      "path": "firmware/main.c",
+      "bytes": 9838,
+      "sha256": "b52aaeb3b668196356a6847bec27aba57a1a434df402e95095fbcb9e3ecda31d"
+    },
+    {
+      "path": "firmware/main_original_pndr.c",
+      "bytes": 8015,
+      "sha256": "5cc2a02abdf0dd5beb55fdbf8789cd948bbe1fb1cedd600d0709b8f4bf68ef36"
+    },
+    {
+      "path": "firmware/usb_descriptors_direct.c",
+      "bytes": 1758,
+      "sha256": "f0dd41ae85b29842fdc07767781408c57a018b71e41995879858c499d2240572"
+    },
+    {
+      "path": "host/__pycache__/PNDR_DIAGNOSTIC_HOST.cpython-312.pyc",
+      "bytes": 12100,
+      "sha256": "afd858d47fc88a074b5bdfa9066857592d1475bdf0c54382e45ebdd10dde186c"
+    },
+    {
+      "path": "host/PNDR_DIAGNOSTIC_HOST.py",
+      "bytes": 5113,
+      "sha256": "8526f8442816c194066292ab401cf0b694710b9854bd634e142e6d48b2123436"
+    },
+    {
+      "path": "LICENSE_STATUS.md",
+      "bytes": 328,
+      "sha256": "97cbb90bea2721174f5ead444d66d3290d343f4da2a1160bbb028acf1a9abd03"
+    },
+    {
+      "path": "README.es.md",
+      "bytes": 488,
+      "sha256": "24c4010b206f2beb900fe5f0f56f7517f6aaddee788039a0e268b1086901f452"
+    },
+    {
+      "path": "README.md",
+      "bytes": 453,
+      "sha256": "c6f3cc9344f6ee11e60939c272169bb428bc0d2e31594212c8d276771a4157a3"
+    },
+    {
+      "path": "SECURITY.md",
+      "bytes": 248,
+      "sha256": "bf0843766230ba824bd94ad26b97c766179ced9b02536c7891d5c2ec6350d7ba"
+    },
+    {
+      "path": "tests/__pycache__/test_diagnostic_host.cpython-312.pyc",
+      "bytes": 3802,
+      "sha256": "350448998394f6fd64691cee7f3d42ecfb7854f01fd4a35eb24736dad4124431"
+    },
+    {
+      "path": "tests/test_diagnostic_host.py",
+      "bytes": 1002,
+      "sha256": "187c768e2345db4fcbbab3393732781071a971bf83c5619928389a8eba0d7242"
+    }
+  ],
+  "binary_evidence_included": false
+}
