@@ -45,3 +45,20 @@ py -3 -m unittest discover -s tests -p "test_*.py" -q
 
 Consulta [README.md](README.md), la documentación bilingüe y
 [LICENSE_STATUS.md](LICENSE_STATUS.md).
+
+## UF2 precompilados
+
+El repositorio incluye tres artefactos compilados localmente en
+`firmware/releases/`. Se ofrecen para inspección o carga manual; esta
+publicación no programó ningún dispositivo.
+
+| Archivo | Tamaño | SHA-256 |
+|---|---:|---|
+| `pndr-direct-build-direct.uf2` | 50.176 | `d5c8566e73c286a16b57111ffbe9741599bb14bcb43822c6d1ab48ad018c307f` |
+| `pndr-direct-build-arm2.uf2` | 50.176 | `f1674aa124e763e16af20b1f44270f53a268a6f39f5187fb12be28cc3bf452bd` |
+| `pndr-diagnostic.uf2` | 53.248 | `cfa9d743d2b6ad5862a328cc0dcb1f5aac1e5b0567380f9c81c9486c6b3d0f5c` |
+
+Usa `firmware/FIRMWARE_MANIFEST.json` para verificar los hashes. La variante
+diagnóstica corresponde al desarrollo PNDR v2; después de cargarla hay que
+verificar la respuesta del protocolo y conservar el firmware anterior para
+recuperación.

@@ -1,0 +1,23 @@
+{
+  "artifacts": [
+    {
+      "file": "pndr-diagnostic.uf2",
+      "bytes": 53248,
+      "sha256": "cfa9d743d2b6ad5862a328cc0dcb1f5aac1e5b0567380f9c81c9486c6b3d0f5c",
+      "status": "compiled artifact; manual loading only"
+    },
+    {
+      "file": "pndr-direct-build-arm2.uf2",
+      "bytes": 50176,
+      "sha256": "f1674aa124e763e16af20b1f44270f53a268a6f39f5187fb12be28cc3bf452bd",
+      "status": "compiled artifact; manual loading only"
+    },
+    {
+      "file": "pndr-direct-build-direct.uf2",
+      "bytes": 50176,
+      "sha256": "d5c8566e73c286a16b57111ffbe9741599bb14bcb43822c6d1ab48ad018c307f",
+      "status": "compiled artifact; manual loading only"
+    }
+  ],
+  "warning": "No UF2 was loaded automatically; physical validation remains pending."
+}\n

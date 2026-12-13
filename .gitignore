@@ -1,6 +1,7 @@
 build/
 build-*/
 *.uf2
+!firmware/releases/*.uf2
 *.elf
 *.bin
 *.hex
